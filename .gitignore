@@ -1,0 +1,4 @@
+postgresql
+conf/*
+!conf/odoo.conf
+.env
